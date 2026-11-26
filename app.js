@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:8080/api/students';
+const API_URL = 'https://api-students-back.onrender.com';
 
 // Elementos globales del DOM (se asignan al cargar la página)
 let form, inputId, inputName, inputLastname, inputEmail, inputAge, btnSave, btnCancel, tableBody, alertBox;
